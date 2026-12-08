@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savor & Crumb | Nigerian Flavour, Beautiful Bakes</title>
+  <meta name="description" content="From smoky jollof to celebration cakes — Nigerian comfort food and beautiful bakes, made fresh for your table in Abuja." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%233a2416%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23c9a227%22%20text-anchor%3D%22middle%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E" />
+</head>
+<body>
+  <!-- Announcement bar -->
+  <div class="announcement-bar">
+    <div class="container">
+      <p>A little comfort. A lot of flavour. Made fresh, just for you.</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Savor and Crumb home">
+        <span class="brand-name">savor <span class="brand-amp">&amp;</span> crumb</span>
+        <span class="brand-tagline">Good food. Great moments.</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <button class="nav-link" data-scroll="home">HOME</button>
+        <button class="nav-link" data-scroll="menu">OUR MENU</button>
+        <button class="nav-link" data-scroll="cakes">CAKES &amp; PASTRIES</button>
+        <button class="nav-link" data-scroll="catering">CATERING</button>
+        <button class="nav-link" data-scroll="story">OUR STORY</button>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="View your order, 0 items">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <a href="https://wa.me/2347052087418?text=Hello!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm order-now-btn">
+          ORDER NOW <span aria-hidden="true">&rarr;</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="container mobile-menu-inner">
+        <button class="mobile-nav-link" data-scroll="home">HOME</button>
+        <button class="mobile-nav-link" data-scroll="menu">OUR MENU</button>
+        <button class="mobile-nav-link" data-scroll="cakes">CAKES &amp; PASTRIES</button>
+        <button class="mobile-nav-link" data-scroll="catering">CATERING</button>
+        <button class="mobile-nav-link" data-scroll="story">OUR STORY</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-bg" style="background-image: url('images/smoky-jollof-chicken.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-text">FROM OUR KITCHEN, WITH LOVE</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-line">Good food.</span>
+          <span class="hero-line">Beautifully made.</span>
+          <span class="hero-line hero-accent">For your table.</span>
+        </h1>
+        <p class="hero-desc">From smoky jollof to celebration cakes, discover a little something for every craving and occasion.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" data-scroll="menu">EXPLORE THE MENU <span aria-hidden="true">&rarr;</span></button>
+          <a href="https://wa.me/2347052087418?text=Hello!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.821.487 3.53 1.338 5L2.5 21.5l4.5-.838A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            ORDER ON WHATSAPP
+          </a>
+        </div>
+        <div class="hero-features">
+          <span class="hero-feature"><span class="check">&check;</span> Freshly prepared</span>
+          <span class="hero-feature"><span class="check">&check;</span> Quality ingredients</span>
+          <span class="hero-feature"><span class="check">&check;</span> Made with care</span>
+        </div>
+      </div>
+      <div class="hero-featured">
+        <p class="hero-featured-label">THE EVERYDAY FAVOURITE</p>
+        <p class="hero-featured-name">Smoky Jollof &amp; Chicken</p>
+        <p class="hero-featured-page">01 / 04</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick actions -->
+  <section class="quick-actions-section">
+    <div class="container">
+      <div class="quick-actions-grid">
+        <button class="quick-action" data-scroll="menu">
+          <span class="quick-icon" aria-hidden="true">&#127859;</span>
+          <span class="quick-title">Something delicious</span>
+          <span class="quick-sub">Explore our menu &rarr;</span>
+        </button>
+        <button class="quick-action" data-scroll="cakes">
+          <span class="quick-icon" aria-hidden="true">&#127874;</span>
+          <span class="quick-title">Make it a celebration</span>
+          <span class="quick-sub">Request a custom cake &rarr;</span>
+        </button>
+        <button class="quick-action" data-scroll="catering">
+          <span class="quick-icon" aria-hidden="true">&#127881;</span>
+          <span class="quick-title">Feed your favourite people</span>
+          <span class="quick-sub">Plan your event &rarr;</span>
+        </button>
+        <button class="quick-action" data-scroll="delivery">
+          <span class="quick-icon" aria-hidden="true">&#128666;</span>
+          <span class="quick-title">Good food, at your door</span>
+          <span class="quick-sub">Ask about delivery &rarr;</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">FRESH FROM THE KITCHEN</p>
+        <h2 class="section-title">Meet your next craving.</h2>
+        <p class="section-desc">Comforting classics. Sweet little indulgences. Always made with love.</p>
+      </div>
+
+      <div class="menu-slideshow" id="menuSlideshow" aria-label="Food slideshow" aria-roledescription="carousel">
+        <div class="slideshow-track" id="slideshowTrack"></div>
+        <button class="slideshow-btn slideshow-prev" id="slideshowPrev" aria-label="Previous slide">&lsaquo;</button>
+        <button class="slideshow-btn slideshow-next" id="slideshowNext" aria-label="Next slide">&rsaquo;</button>
+        <div class="slideshow-dots" id="slideshowDots" role="tablist" aria-label="Slide indicators"></div>
+      </div>
+
+      <div class="menu-controls">
+        <div class="category-tabs" role="tablist" aria-label="Menu categories" id="categoryTabs">
+          <button class="cat-tab active" data-cat="all" role="tab" aria-selected="true">All favourites</button>
+          <button class="cat-tab" data-cat="meals" role="tab" aria-selected="false">Meals</button>
+          <button class="cat-tab" data-cat="grills" role="tab" aria-selected="false">Grills</button>
+          <button class="cat-tab" data-cat="small-chops" role="tab" aria-selected="false">Small Chops</button>
+          <button class="cat-tab" data-cat="cakes" role="tab" aria-selected="false">Cakes &amp; Desserts</button>
+        </div>
+        <div class="menu-search-sort">
+          <div class="search-box">
+            <label for="searchDishes" class="sr-only">Search dishes</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="search" id="searchDishes" placeholder="Search dishes..." />
+          </div>
+          <div class="sort-box">
+            <label for="sortMenu" class="sr-only">Sort menu</label>
+            <select id="sortMenu">
+              <option value="featured">Featured</option>
+              <option value="popular">Popular</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="available">Available</option>
+            </select>
+            <svg class="sort-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-note">Sample menu and prices; final availability is confirmed when you order.</p>
+    </div>
+  </section>
+
+  <!-- Cakes -->
+  <section id="cakes" class="cakes-section">
+    <div class="container">
+      <div class="cakes-grid">
+        <div class="cakes-text">
+          <p class="section-eyebrow">A LITTLE SWEETNESS. A BIG MEMORY.</p>
+          <h2 class="section-title">Made for your <span class="accent-italic">special moments.</span></h2>
+          <p class="section-desc">A birthday wish. A big &ldquo;I do.&rdquo; A just-because treat. Beautiful cakes and thoughtfully made pastries that make the moment yours.</p>
+          <div class="occasions">
+            <span class="occasion"><span class="diamond">&diams;</span> Birthdays</span>
+            <span class="occasion"><span class="diamond">&diams;</span> Weddings</span>
+            <span class="occasion"><span class="diamond">&diams;</span> Just because</span>
+          </div>
+          <div class="cakes-buttons">
+            <a href="https://wa.me/2347052087418?text=Hello!%20I%27d%20like%20to%20request%20a%20custom%20cake." target="_blank" rel="noopener noreferrer" class="btn btn-primary">LET&apos;S CREATE YOUR CAKE</a>
+            <button class="btn btn-outline" id="exploreCakesBtn">Explore cakes &amp; treats</button>
+          </div>
+        </div>
+        <div class="cakes-image">
+          <img src="images/strawberry-celebration-cake.jpg" alt="Strawberry buttercream celebration cake" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering -->
+  <section id="catering" class="catering-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">GOOD FOOD BRINGS PEOPLE TOGETHER</p>
+        <h2 class="section-title">You bring the people. <span class="accent-italic">We&apos;ll bring the flavour.</span></h2>
+        <p class="section-desc">Small gatherings, big celebrations and everything in between. Let&apos;s make your next event deliciously unforgettable.</p>
+      </div>
+      <div class="catering-grid">
+        <div class="catering-image">
+          <img src="images/party-small-chops-platter.jpg" alt="A sharing platter of Nigerian small chops" loading="lazy" />
+        </div>
+        <div class="catering-content">
+          <p class="section-eyebrow">A TABLE FOR EVERY OCCASION</p>
+          <h3 class="catering-subtitle">Better when shared.</h3>
+          <p class="section-desc">From intimate dinners to grand celebrations, we tailor menus to fit your guest list and budget.</p>
+          <div class="tiers-grid" id="tiersGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section id="story" class="story-section">
+    <div class="container">
+      <div class="story-content">
+        <p class="section-eyebrow">THE SAVOR &amp; CRUMB STORY</p>
+        <h2 class="section-title">A love for food. <span class="accent-italic">A heart for people.</span></h2>
+        <p class="section-desc">Inspired by the warmth of a Nigerian family table, Savor &amp; Crumb brings comforting meals, joyful bakes and celebration-ready spreads together under one roof.</p>
+        <p class="section-desc">Our idea is simple: food should feel as good as it tastes. Every plate, every crumb, every occasion deserves a little care.</p>
+        <p class="story-signature">From our kitchen, with love.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <h3 class="value-title">Freshly prepared</h3>
+          <p class="value-desc">Thoughtfully made meals and treats.</p>
+        </article>
+        <article class="value-card">
+          <h3 class="value-title">Care in every detail</h3>
+          <p class="value-desc">Good ingredients. Beautiful finishing.</p>
+        </article>
+        <article class="value-card">
+          <h3 class="value-title">Made for your moments</h3>
+          <p class="value-desc">Everyday cravings to big celebrations.</p>
+        </article>
+        <article class="value-card">
+          <h3 class="value-title">Human, helpful service</h3>
+          <p class="value-desc">A conversation, not a complicated order.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to order -->
+  <section class="howto-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">FROM CRAVING TO COMFORT</p>
+        <h2 class="section-title">Your next meal is a few taps away.</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3 class="step-title">Find your favourite</h3>
+          <p class="step-desc">Explore the menu and choose your food.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3 class="step-title">Make it yours</h3>
+          <p class="step-desc">Add quantities and any special requests.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3 class="step-title">Let&apos;s chat</h3>
+          <p class="step-desc">Send your order for confirmation on WhatsApp.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3 class="step-title">Enjoy every bite</h3>
+          <p class="step-desc">Confirm pickup or delivery with our team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">WORDS AROUND THE TABLE</p>
+        <h2 class="section-title">Good food. Happy people.</h2>
+        <p class="section-note">Sample customer stories &mdash; ready to be replaced with verified reviews.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-quote">&ldquo;That smoky jollof flavour is exactly what I was craving. The small chops were a lovely extra.&rdquo;</blockquote>
+          <div class="review-author">
+            <div class="author-avatar">TO</div>
+            <div>
+              <p class="author-name">Tomi O.</p>
+              <p class="author-label">Sample meal review</p>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-quote">&ldquo;The cake looked beautiful on our celebration table. Such a thoughtful finishing touch.&rdquo;</blockquote>
+          <div class="review-author">
+            <div class="author-avatar">AN</div>
+            <div>
+              <p class="author-name">Amaka N.</p>
+              <p class="author-label">Sample cake review</p>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-quote">&ldquo;A lovely spread for sharing with friends. Everyone found something they wanted to try.&rdquo;</blockquote>
+          <div class="review-author">
+            <div class="author-avatar">DA</div>
+            <div>
+              <p class="author-name">David A.</p>
+              <p class="author-label">Sample catering review</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">A TASTE OF THE MENU</p>
+        <h2 class="section-title">A little peek at the delicious.</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item" aria-label="View smoky jollof and chicken photograph">
+          <img src="images/smoky-jollof-chicken.jpg" alt="Smoky jollof rice with grilled chicken" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View strawberry celebration cake photograph">
+          <img src="images/strawberry-celebration-cake.jpg" alt="Strawberry celebration cake" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View small chops box photograph">
+          <img src="images/small-chops-box.jpg" alt="Nigerian small chops platter" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View signature beef suya photograph">
+          <img src="images/signature-beef-suya.jpg" alt="Beef suya skewers on the grill" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View party jollof tray photograph">
+          <img src="images/party-jollof-tray.jpg" alt="Party jollof rice tray" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View cake and pastry treat box photograph">
+          <img src="images/cake-pastry-treat-box.jpg" alt="Caramel and chocolate cupcakes" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View party small chops platter photograph">
+          <img src="images/party-small-chops-platter.jpg" alt="Party small chops platter" loading="lazy" />
+        </button>
+        <button class="gallery-item" aria-label="View suya skewer pack photograph">
+          <img src="images/suya-skewer-pack.jpg" alt="Grilled beef suya skewers" loading="lazy" />
+        </button>
+      </div>
+      <p class="gallery-note">Food photography generated for Savor & Crumb.</p>
+    </div>
+  </section>
+
+  <!-- Delivery -->
+  <section id="delivery" class="delivery-section">
+    <div class="container">
+      <div class="delivery-grid">
+        <div class="delivery-text">
+          <p class="section-eyebrow">LET&apos;S GET GOOD FOOD TO YOU</p>
+          <h2 class="section-title">At your door. <span class="accent-italic">Or ready for pickup.</span></h2>
+          <p class="section-desc">Tell us your location and we&apos;ll confirm delivery availability, timing and fees before you order.</p>
+          <dl class="delivery-info">
+            <div class="delivery-row">
+              <dt>Delivery areas</dt>
+              <dd>Confirm your area with us</dd>
+            </div>
+            <div class="delivery-row">
+              <dt>Opening hours</dt>
+              <dd>Mon&ndash;Sat 9am&ndash;8pm &middot; Sun 12pm&ndash;6pm</dd>
+            </div>
+            <div class="delivery-row">
+              <dt>Pickup location</dt>
+              <dd>Wuse 2, Abuja, Nigeria</dd>
+            </div>
+          </dl>
+          <div class="delivery-buttons">
+            <button class="btn btn-primary" id="checkDeliveryBtn">CHECK DELIVERY AVAILABILITY</button>
+            <a href="https://maps.google.com/?q=Wuse+2+Abuja+Nigeria" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Get directions</a>
+          </div>
+        </div>
+        <div class="delivery-map">
+          <div class="map-placeholder">
+            <span class="map-pin" aria-hidden="true">&#128205;</span>
+            <p class="map-title">Wuse 2, Abuja</p>
+            <p class="map-sub">Pickup &amp; delivery hub</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container faq-container">
+      <div class="section-header">
+        <p class="section-eyebrow">A FEW THINGS YOU MIGHT WONDER</p>
+        <h2 class="section-title">Good questions.</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-logo">savor <span class="brand-amp">&amp;</span> crumb</p>
+          <p class="footer-desc">Nigerian comfort food and beautiful bakes, made fresh for your table.</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Quick links</p>
+          <ul class="footer-links">
+            <li><button data-scroll="menu">Our Menu</button></li>
+            <li><button data-scroll="cakes">Cakes &amp; Pastries</button></li>
+            <li><button data-scroll="catering">Catering</button></li>
+            <li><button data-scroll="story">Our Story</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Contact</p>
+          <ul class="footer-links">
+            <li>Wuse 2, Abuja, Nigeria</li>
+            <li>Mon&ndash;Sat 9am&ndash;8pm</li>
+            <li>Sun 12pm&ndash;6pm</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Order</p>
+          <a href="https://wa.me/2347052087418?text=Hello!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">ORDER ON WHATSAPP</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savor &amp; Crumb. All rights reserved.</p>
+        <p>Sample menu and prices. Final availability confirmed when you order.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/2347052087418?text=Hello!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 1.821.487 3.53 1.338 5L2.5 21.5l4.5-.838A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" fill="none" stroke="currentColor" stroke-width="1.5" />
+    </svg>
+  </a>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order">
+    <div class="cart-header">
+      <h2>Your Order</h2>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-footer" id="cartFooter"></div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
